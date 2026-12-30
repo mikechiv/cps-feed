@@ -4,7 +4,15 @@
 <title>Comparative Political Studies</title>
 <link>https://journals.sagepub.com/home/cps</link>
 <description>JPE ahead-of-print articles and the latest published issue (via CrossRef)</description>
-<lastBuildDate>Wed, 30 Dec 2026 03:59:03 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:18:46 +0000</lastBuildDate>
+<item>
+<title>The Chief’s Resource Curse: Land Quality and Corruption Among Traditional Leaders</title>
+<link>https://doi.org/10.1177/00104140261519355</link>
+<guid isPermaLink="false">10.1177/00104140261519355</guid>
+<category>Ahead of Print</category>
+<pubDate>Wed, 30 Dec 2026 03:38:02 +0000</pubDate>
+<description>[Ahead of Print]&lt;br/&gt;&lt;br/&gt;Authors: Vladimir Chlouba, Rasheed Ibrahim&lt;br/&gt;&lt;br/&gt;&amp;lt;jats:p&amp;gt;When do unelected traditional leaders act as stewards of their communities and when do they yield to the temptations of self-dealing? We answer this question by hypothesizing a “chief’s resource curse,” arguing that control over valuable resources makes traditional leaders corrupt, but only in contexts where informal checks on their power are weak. Using continent-wide survey data from Africa combined with a geocoded measure of land value, we show that higher soil quality is associated with greater perceived corruption among chiefs, but only where local institutions are less accountable. This interaction is robust across multiple model specifications and persists after adjusting for a range of individual- and group-level characteristics. These findings suggest that traditional leaders’ behavior is shaped not only by the material endowments they oversee but also by the informal institutional context in which they govern, highlighting the importance of accountability in curbing elite abuse in non-electoral settings.&amp;lt;/jats:p&amp;gt;</description>
+</item>
 <item>
 <title>The Consistently Positive Effects of Appeals to Rural Places. An Experimental Study on the Effect of Place-Based Appeals in France</title>
 <link>https://doi.org/10.1177/00104140261519354</link>
@@ -542,14 +550,6 @@
                     &amp;lt;jats:italic toggle="yes"&amp;gt;when&amp;lt;/jats:italic&amp;gt;
                     it has varied.
                   &amp;lt;/jats:p&amp;gt;</description>
-</item>
-<item>
-<title>Crises and Ideological Change in Authoritarian Regimes: Evidence From the July 2016 Coup Attempt in Turkey</title>
-<link>https://doi.org/10.1177/00104140251369324</link>
-<guid isPermaLink="false">10.1177/00104140251369324</guid>
-<category>Volume 59, Issue 9</category>
-<pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
-<description>[Volume 59, Issue 9]&lt;br/&gt;&lt;br/&gt;Authors: Mehmet Yavuz&lt;br/&gt;&lt;br/&gt;&amp;lt;jats:p&amp;gt;In this study, I investigate how crises affect the ideological claims of authoritarian regimes. While existing studies emphasize the significance of ideological legitimation claims for the consolidation of authoritarian regimes, they do not examine whether the intensity and usage of these claims change after a crisis. I address this gap by utilizing the competitive authoritarian regime of Turkey before and after the July 2016 coup attempt. I use a novel dataset of President Erdoğan’s speeches and combine various text-as-data tools, including word embeddings, dictionary-based measures, and topic modeling, with an interrupted time series analysis. The results suggest that the coup attempt led to a short-term increase in the intensity of ideological claims and a long-lasting increase in the ideological framing of regime outsiders in Erdoğan’s speeches. These results demonstrate that crises transform the ideological claims of authoritarian regimes by reshaping how and to what extent such claims are used.&amp;lt;/jats:p&amp;gt;</description>
 </item>
 </channel>
 </rss>
